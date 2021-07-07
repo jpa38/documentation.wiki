@@ -15,8 +15,9 @@
 - [Dessins ASCII](#dessins-ascii)
 - [Les extensions](#les-extensions)
   - [Markdown All in One (VS Code)](#markdown-all-in-one-vs-code)
-  - [Mardown PDF (VS Code)](#mardown-pdf-vs-code)
     - [Description](#description)
+  - [Mardown PDF (VS Code)](#mardown-pdf-vs-code)
+    - [Description](#description-1)
     - [Usage](#usage)
     - [Configuration](#configuration)
 - [Intégration PUML](#intégration-puml)
@@ -270,7 +271,11 @@ Sans tabulation il rendra :
 
 ## Markdown All in One (VS Code)
 
-(https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
+
+
+
+### Description
 
 Fonctionnalitées importantes :
 
@@ -282,7 +287,13 @@ Fonctionnalitées importantes :
 
 https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf#markdown-pdfexecutablepath
 
+Attention nécessite Chromium
+
 ### Description
+
+Fonctionnalitée importante :
+
+- Print Markdown to HTML
 
 
 Export file to `PDF`, `HTML`, `JPG`, `PNG`.
@@ -297,6 +308,9 @@ Export file to `PDF`, `HTML`, `JPG`, `PNG`.
 
 ### Configuration
 
+Si chromium ne s'est pas installé, on peut le télécharger ici : https://www.chromium.org/getting-involved/download-chromium
+
+Bien paramétrer le path de chromium dans les settings par la suite.
 
 Rajouter ces ligne au fichier de configuration:
 ```json
@@ -308,10 +322,6 @@ Rajouter ces ligne au fichier de configuration:
       ],
 }
 ```
-
-
-
-
 
 
 # Intégration PUML
