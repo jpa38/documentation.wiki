@@ -1,8 +1,8 @@
 # Mise en oeuvre générale
 
-## Les prérequis
+Dans l'ordre :
 
-### Installer GIT
+## Installer GIT
 
 Installer git : https://git-scm.com/downloads
 
@@ -11,7 +11,7 @@ Installer git : https://git-scm.com/downloads
 ## Cloner un dépot
 
 ```bash
-git clone https://github.com/jpa38/Unity.git
+git clone url_du_depot_github.git
 ```
 
 # Mise à jour du dépot
