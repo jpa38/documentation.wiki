@@ -6,15 +6,13 @@ Dans l'ordre :
 
 Installer git : https://git-scm.com/downloads
 
-## Le .gitignore
-
 ## Cloner un dépot
 
 ```bash
 git clone url_du_depot_github.git
 ```
 
-# Mise à jour du dépot
+## Mise à jour du dépot
 
 ```bash
 git add --all; git commit -m "majvscode"; git pull; git push
@@ -22,3 +20,7 @@ git add --all; git commit -m "majvscode"; git pull; git push
 
 - pull = on récupère les modification
 - push = on injecte les modifications
+
+# Le .gitignore
+
+todo
