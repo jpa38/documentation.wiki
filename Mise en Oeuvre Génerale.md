@@ -1,3 +1,11 @@
+- [Mise en oeuvre générale](#mise-en-oeuvre-générale)
+  - [Installer GIT](#installer-git)
+  - [Cloner un dépot](#cloner-un-dépot)
+  - [Mise à jour du dépot](#mise-à-jour-du-dépot)
+- [Le .gitignore](#le-gitignore)
+
+---
+
 # Mise en oeuvre générale
 
 Dans l'ordre :
