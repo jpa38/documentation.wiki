@@ -8,6 +8,8 @@ Installer git : https://git-scm.com/downloads
 
 ## Cloner un dépot
 
+Dans le répertoire où l'on veut inserer le code :
+
 ```bash
 git clone url_du_depot_github.git
 ```
