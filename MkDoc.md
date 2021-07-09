@@ -29,6 +29,8 @@ NOTICE D'UTILISATION DU MKDOC
 - [Pousser la documentation online](#pousser-la-documentation-online)
   - [Installer WinSCP](#installer-winscp)
   - [Créer le fichier de configuration](#créer-le-fichier-de-configuration)
+  - [Créer le fichier d'execution](#créer-le-fichier-dexecution)
+  - [Injecter le site web](#injecter-le-site-web)
 
 
 # Les liens
@@ -222,7 +224,8 @@ Le logiciel est disponible à cette adresse : https://winscp.net/eng/index.php
 
 ## Créer le fichier de configuration
 
-Créer un fichier nommé `synchro_web_config.txt`
+1. Créer un fichier nommé `synchro_web_config.txt`
+2. Y copier et adapter les éléments ci dessous :
 
 ```
 # La mise en oeuvre est disponible ici :http://www.tutos.eu/?n=5458
@@ -272,4 +275,25 @@ close
 # Exit WinSCP
 exit
 
+```
+
+## Créer le fichier d'execution
+
+1. Créer un fichier nommé `synchro_web.bat`
+2. Y copier et adapter les éléments ci dessous :
+
+```bat
+"C:\le_chemin_pour_atteindre\WinSCP.com" /ini=null /console /script=".\synchro_web_config.txt"
+REM ************************************************************************************************************
+REM Script permettant de synchroniser la notice vers un site web.
+REM
+REM Ce script prend en argument le fichier de configuration "synchro_web_config.txt"
+```
+
+## Injecter le site web
+
+A ce stade les étapes ci dessus on étés faites.
+
+```cmd
+C:\le_chemin_pour_atteindre\synchro_web.bat
 ```
