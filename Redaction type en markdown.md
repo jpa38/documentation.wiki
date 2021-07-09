@@ -1,8 +1,9 @@
-# R2daction typ en markdown
+# Rédaction type en markdown
 
 
 ## Synthèse
 
+Todo
 
 ## Le filtrage web
 
@@ -27,6 +28,13 @@ Copyright:  © JPA 2020
 ## Le sommaire
 
 ```
-<!-- Le sommaire pour MkDocs-->
+<!-- Le sommaire pour MkDocs -->
 [TOC]
+```
+Le sommaire peu également être ré-inserer la fin du document pour l'ergonomie
+
+```
+<!--
+Une génération de sommaire ici pour la lecture au format markdown
+-->
 ```
