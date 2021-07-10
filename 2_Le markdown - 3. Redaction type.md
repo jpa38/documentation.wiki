@@ -18,13 +18,15 @@ Copyright:  © JPA 2020
 
 <!-- Le sommaire pour MkDocs -->
 [TOC]
+<!-- FIN sommaire pour MkDocs -->
 
+<!-- Les liens de référence -->
+[le_txt]: https://www.google.de/ "Google"
+<!-- FIN liens de référence -->
 
 
 
 ICI LE CONTENU DU DOCUMENT
-
-
 
 
 
