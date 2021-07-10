@@ -1,5 +1,7 @@
 # Rédaction type en markdown
 
+Ce que doit contenir une page markdown en général :
+
 ```md
 <!-- Pour empecher le référencement par google -->
 <meta name="robots" content="none" />
