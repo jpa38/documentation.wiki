@@ -1,5 +1,54 @@
 # Proteger une page web avec javascript
 
+
+## Inserer un bouton copier
+
+Dans le document on peut inserer plusieur fois le code ci dessous.
+
+```javascript
+<p>
+<textarea class="js-copytextarea" readonly="readonly" style="width:100%;background-color:black;color:white;" rows="1">
+LE TEXTE QUI SERA COPIE
+</textarea>
+<br>
+<button class="js-textareacopybtn">Copier</button>
+</p>
+<br>
+```
+
+Puis à la fin du document coller ce code :
+
+```javascript
+<script>
+window.onload = function () {
+  // Get all the elements that match the selector as arrays
+  var copyTextareaBtn = Array.prototype.slice.call(document.querySelectorAll('.js-textareacopybtn'));
+  var copyTextarea = Array.prototype.slice.call(document.querySelectorAll('.js-copytextarea'));
+
+  // Loop through the button array and set up event handlers for each element
+  copyTextareaBtn.forEach(function(btn, idx){
+  
+    btn.addEventListener("click", function(){
+    
+      // Get the textarea who's index matches the index of the button
+      copyTextarea[idx].select();
+
+      try {
+        var msg = document.execCommand('copy') ? 'successful' : 'unsuccessful';
+        console.log('Copying text command was ' + msg);
+      } catch (err) {
+        console.log('Whoops, unable to copy');
+      } 
+      
+    });
+    
+  });
+}
+</script>
+```
+
+## Protection par mot de passe
+
 ```javascript
 
 <div class="myDIV">
@@ -35,3 +84,5 @@ ze_doc.style.display == "block";
 
 </script>
 ```
+
+
