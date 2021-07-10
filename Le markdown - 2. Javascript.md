@@ -1,8 +1,13 @@
 # Proteger une page web avec javascript
 
-Le code javascript fonctionne lorsque le markdown est converti en HTML
+## Sommaire
+- [Proteger une page web avec javascript](#proteger-une-page-web-avec-javascript)
+  - [Sommaire](#sommaire)
+  - [Inserer un bouton copier](#inserer-un-bouton-copier)
+  - [Protection de l'accès d'une page par mot de passe](#protection-de-laccès-dune-page-par-mot-de-passe)
+  - [Sommaire](#sommaire-1)
 
-[TOC]
+Le code javascript fonctionne lorsque le markdown est converti en HTML
 
 ## Inserer un bouton copier
 
@@ -50,7 +55,7 @@ window.onload = function () {
 </script>
 ```
 
-## Protection par mot de passe
+## Protection de l'accès d'une page par mot de passe
 
 ```javascript
 
@@ -88,4 +93,9 @@ ze_doc.style.display == "block";
 </script>
 ```
 
-
+## Sommaire
+- [Proteger une page web avec javascript](#proteger-une-page-web-avec-javascript)
+  - [Sommaire](#sommaire)
+  - [Inserer un bouton copier](#inserer-un-bouton-copier)
+  - [Protection de l'accès d'une page par mot de passe](#protection-de-laccès-dune-page-par-mot-de-passe)
+  - [Sommaire](#sommaire-1)
