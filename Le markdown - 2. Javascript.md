@@ -1,5 +1,8 @@
 # Proteger une page web avec javascript
 
+Le code javascript fonctionne lorsque le markdown est converti en HTML
+
+[TOC]
 
 ## Inserer un bouton copier
 
