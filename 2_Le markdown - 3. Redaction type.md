@@ -3,10 +3,6 @@
 Ce que doit contenir une page markdown en général :
 
 ```md
-<!-- Pour empecher le référencement par google -->
-<meta name="robots" content="none" />
-
-<!-- Pour inserer les metadonnées dans le documents -->
 ---
 Title:    Le titre du document
 Author:   Jérome PALANCA
@@ -14,6 +10,11 @@ Date:     La date
 Comment:  Les commentaires
 Copyright:  © JPA 2020
 ---
+
+<!-- Ci dessus pour inserer les metadonnées dans le documents. Doit être au tout début. -->
+
+<!-- Pour empecher le référencement par google -->
+<meta name="robots" content="none" />
 
 
 <!-- Le sommaire pour MkDocs -->
